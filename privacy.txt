@@ -1,0 +1,17 @@
+FuturesPro 1.2.0 · 18 December 2026
+This calculator uses public market data. It does not connect to a trading account, place orders or require exchange credentials.
+
+Your device and saved trades
+The app stores your local profile name, join date, saved trades and update preferences on this device. The profile is not a secure account. Profiles on the same installation share one trade history. Logging out removes the current profile but leaves saved trades. Delete individual trades or use Clear All in Trade History. Clearing app storage removes local records and preferences. Android backup and restore may retain copies depending on your settings.
+
+Calculations and market prices
+Calculations run locally. This build has no configured AI key and does not send trades for AI analysis. Selecting a market connects to Binance, Bybit, OKX, Bitget or Gate.io. That exchange receives network information such as your IP address and requests for markets or selected pairs. Its own privacy and retention practices apply.
+
+GitHub releases
+When a release repository is configured, the app checks GitHub for the latest public APK at launch, caching successful responses for 24 hours. You can turn off startup checks in the menu or request a manual check. GitHub receives the repository request and network information including your IP address. We do not include your local profile, trades or calculations. Opening a release page uses your browser. Updates require your action.
+
+Advertising and choices
+The release app uses Google AdMob and Google's consent platform. Google may collect and share IP addresses, device and account identifiers, interactions and diagnostic data for advertising, analytics and fraud prevention. Where available, use Privacy options in the calculator footer to review your choices. Google's privacy policy is at https://policies.google.com/privacy.
+
+Questions
+For general questions, visit https://github.com/suddalasanthosh/FuturesPro/issues. Do not post personal or trading information in a public issue.
