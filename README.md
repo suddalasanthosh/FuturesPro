@@ -1,6 +1,12 @@
-﻿# FuturesPro 1.2.0 for Android
+﻿<img src="FuturesPro-icon.png" width="96" alt="FuturesPro blue arrows" />
 
-Download [FuturesPro-1.2.0.apk](https://github.com/suddalasanthosh/FuturesPro/releases/download/v1.2.0/FuturesPro-1.2.0.apk) from [Releases](https://github.com/suddalasanthosh/FuturesPro/releases/latest) to install the calculator on Android 6.0 or newer. The source archives are not installable.
+# FuturesPro 1.2.1 for Android
+
+Download [FuturesPro-1.2.1.apk](https://github.com/suddalasanthosh/FuturesPro/releases/download/v1.2.1/FuturesPro-1.2.1.apk) from [Releases](https://github.com/suddalasanthosh/FuturesPro/releases/latest) to install the calculator on Android 6.0 or newer. The source archives are not installable.
+
+## New in 1.2.1
+
+FuturesPro now uses a blue two-arrow launcher icon on white, including round and themed icon variants. Install over the previous release to keep your saved trades.
 
 ## Highlights
 

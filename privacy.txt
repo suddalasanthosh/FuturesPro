@@ -1,4 +1,4 @@
-FuturesPro 1.2.0 · 18 December 2026
+FuturesPro 1.2.1 · 20 December 2026
 This calculator uses public market data. It does not connect to a trading account, place orders or require exchange credentials.
 
 Your device and saved trades
